@@ -1,0 +1,1178 @@
+  [
+  {
+    "id": 1,
+    "name": "Scarf",
+    "category": "Women’s Wear",
+    "subcategory": "Accessories",
+    "price": 399,
+    "size": "S",
+    "used_months": 4,
+    "stock": 5,
+    "description": "A soft and versatile scarf designed to complement any outfit, adding warmth and elegance through luxurious fabrics and beautiful drapes.",
+    "details": {
+      "material": "Leather",
+      "fit": "Relaxed",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/001_1.png",
+      "assets/images/001_2.png",
+      "assets/images/001_3.png"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Belt",
+    "category": "Women’s Wear",
+    "subcategory": "Accessories",
+    "price": 349,
+    "size": "S",
+    "used_months": 7,
+    "stock": 8,
+    "description": "A statement women’s belt made from faux or genuine leather, designed to define the waist and enhance silhouettes with elegant hardware.",
+    "details": {
+      "material": "Poly Blend",
+      "fit": "Tailored",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/002_1.png",
+      "assets/images/002_2.png",
+      "assets/images/002_3.png"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sunglasses",
+    "category": "Women’s Wear",
+    "subcategory": "Accessories",
+    "price": 449,
+    "size": "M",
+    "used_months": 5,
+    "stock": 9,
+    "description": "Stylish UV-protected sunglasses designed for comfort and sophistication, suitable for every face shape and season.",
+    "details": {
+      "material": "Poly Blend",
+      "fit": "Slim",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/003_1.png",
+      "assets/images/003_2.png",
+      "assets/images/003_3.png"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Watch",
+    "category": "Women’s Wear",
+    "subcategory": "Accessories",
+    "price": 799,
+    "size": "S",
+    "used_months": 11,
+    "stock": 10,
+    "description": "A delicate women’s watch combining classic design with functional beauty, perfect for both daywear and formal occasions.",
+    "details": {
+      "material": "Cotton",
+      "fit": "Tailored",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/004_1.jpg",
+      "assets/images/004_2.jpg",
+      "assets/images/004_3.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Clutch",
+    "category": "Women’s Wear",
+    "subcategory": "Bags",
+    "price": 1249,
+    "size": "M",
+    "used_months": 11,
+    "stock": 1,
+    "description": "A refined evening clutch crafted from premium materials with metallic finishes, perfect for parties and special occasions.",
+    "details": {
+      "material": "Wool",
+      "fit": "Oversized",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/005_1.png",
+      "assets/images/005_2.png",
+      "assets/images/005_3.png"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hobo Bag",
+    "category": "Women’s Wear",
+    "subcategory": "Bags",
+    "price": 1399,
+    "size": "XS",
+    "used_months": 7,
+    "stock": 7,
+    "description": "A relaxed, slouchy hobo bag that offers everyday comfort with a touch of chic, ideal for errands or travel.",
+    "details": {
+      "material": "Synthetic",
+      "fit": "Relaxed",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/006_1.jpg",
+      "assets/images/006_2.jpg",
+      "assets/images/006_3.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Satchel",
+    "category": "Women’s Wear",
+    "subcategory": "Bags",
+    "price": 1299,
+    "size": "M",
+    "used_months": 8,
+    "stock": 5,
+    "description": "A structured satchel bag with sturdy handles and clean lines, balancing fashion with professional practicality.",
+    "details": {
+      "material": "Poly Blend",
+      "fit": "Tailored",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/007_1.png",
+      "assets/images/007_2.png",
+      "assets/images/007_3.png"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Tote Bag",
+    "category": "Women’s Wear",
+    "subcategory": "Bags",
+    "price": 1199,
+    "size": "S",
+    "used_months": 13,
+    "stock": 1,
+    "description": "A roomy tote bag offering versatile styling for work, college, or shopping, combining modern simplicity and utility.",
+    "details": {
+      "material": "Denim",
+      "fit": "Oversized",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/008_1.jpg",
+      "assets/images/008_2.jpg",
+      "assets/images/008_3.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Denim Skirt",
+    "category": "Women’s Wear",
+    "subcategory": "Bottoms",
+    "price": 949,
+    "size": "XS",
+    "used_months": 4,
+    "stock": 1,
+    "description": "A timeless denim skirt that flatters all body types, perfect for casual days with tees or dressy blouses.",
+    "details": {
+      "material": "Synthetic",
+      "fit": "Relaxed",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/009_1.png",
+      "assets/images/009_2.png",
+      "assets/images/009_3.png"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Formal Trousers",
+    "category": "Women’s Wear",
+    "subcategory": "Bottoms",
+    "price": 1299,
+    "size": "XS",
+    "used_months": 8,
+    "stock": 1,
+    "description": "Tailored women’s trousers for an elegant office-ready look with clean lines and breathable fabric.",
+    "details": {
+      "material": "Suede",
+      "fit": "Tailored",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/010_1.png",
+      "assets/images/010_2.png",
+      "assets/images/010_3.png"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Low Rise Jeans",
+    "category": "Women’s Wear",
+    "subcategory": "Bottoms",
+    "price": 1049,
+    "size": "L",
+    "used_months": 6,
+    "stock": 9,
+    "description": "Trendy low-rise jeans with a modern silhouette, blending Y2K nostalgia with comfort and stretch.",
+    "details": {
+      "material": "Linen",
+      "fit": "Relaxed",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/011_1.png",
+      "assets/images/011_2.png",
+      "assets/images/011_3.png"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Printed Trousers",
+    "category": "Women’s Wear",
+    "subcategory": "Bottoms",
+    "price": 1449,
+    "size": "XS",
+    "used_months": 10,
+    "stock": 3,
+    "description": "Eye-catching printed trousers in lightweight fabric, adding personality and style to any outfit.",
+    "details": {
+      "material": "Canvas",
+      "fit": "Tailored",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/012_2.png",
+      "assets/images/012_1.png",
+      "assets/images/012_3.png"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Heels",
+    "category": "Women’s Wear",
+    "subcategory": "Footwear",
+    "price": 1349,
+    "size": "L",
+    "used_months": 8,
+    "stock": 5,
+    "description": "Elegant high heels designed for confidence, comfort, and sophistication at formal and social occasions.",
+    "details": {
+      "material": "Linen",
+      "fit": "Oversized",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/013_1.jpg",
+      "assets/images/013_2.jpg",
+      "assets/images/013_3.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Mules",
+    "category": "Women’s Wear",
+    "subcategory": "Footwear",
+    "price": 1349,
+    "size": "XL",
+    "used_months": 3,
+    "stock": 4,
+    "description": "Effortlessly stylish mules offering ease of wear with refined design, perfect for work or casual outings.",
+    "details": {
+      "material": "Canvas",
+      "fit": "Regular",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/014_1.jpg",
+      "assets/images/014_2.jpg",
+      "assets/images/014_3.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Platform Sandals",
+    "category": "Women’s Wear",
+    "subcategory": "Footwear",
+    "price": 2249,
+    "size": "S",
+    "used_months": 2,
+    "stock": 5,
+    "description": "Fashionable platform sandals adding height and support, ideal for summer styling and events.",
+    "details": {
+      "material": "Wool",
+      "fit": "Slim",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/015_1.png",
+      "assets/images/015_2.png",
+      "assets/images/015_3.png"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Sneakers",
+    "category": "Women’s Wear",
+    "subcategory": "Footwear",
+    "price": 1699,
+    "size": "XS",
+    "used_months": 1,
+    "stock": 9,
+    "description": "Trendy sneakers with cushioned soles for all-day comfort, blending sport-inspired design with femininity.",
+    "details": {
+      "material": "Wool",
+      "fit": "Regular",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/016_1.jpg",
+      "assets/images/016_2.jpg",
+      "assets/images/016_3.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Leather Jacket",
+    "category": "Women’s Wear",
+    "subcategory": "Jackets",
+    "price": 1899,
+    "size": "XS",
+    "used_months": 5,
+    "stock": 3,
+    "description": "A classic leather jacket that adds instant edge and timeless style to any wardrobe.",
+    "details": {
+      "material": "Linen",
+      "fit": "Slim",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/017_1.jpg",
+      "assets/images/017_2.jpg",
+      "assets/images/017_3.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Blazer",
+    "category": "Women’s Wear",
+    "subcategory": "Jackets",
+    "price": 2499,
+    "size": "XL",
+    "used_months": 5,
+    "stock": 7,
+    "description": "A structured blazer that transitions from office to evening, offering refined tailoring and modern charm.",
+    "details": {
+      "material": "Synthetic",
+      "fit": "Oversized",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/018_1.png",
+      "assets/images/018_2.png",
+      "assets/images/018_3.png"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Cropped Denim Jacket",
+    "category": "Women’s Wear",
+    "subcategory": "Jackets",
+    "price": 1949,
+    "size": "S",
+    "used_months": 10,
+    "stock": 3,
+    "description": "Youthful cropped denim jacket adding texture and layering flexibility to casual outfits.",
+    "details": {
+      "material": "Cotton",
+      "fit": "Oversized",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/019_1.png",
+      "assets/images/019_2.png",
+      "assets/images/019_3.png"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Longline Winter Jacket",
+    "category": "Women’s Wear",
+    "subcategory": "Jackets",
+    "price": 2199,
+    "size": "S",
+    "used_months": 6,
+    "stock": 9,
+    "description": "Insulated longline winter jacket offering superior warmth and sleek style for cold climates.",
+    "details": {
+      "material": "Linen",
+      "fit": "Oversized",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/020_1.jpg",
+      "assets/images/020_2.jpg",
+      "assets/images/020_3.jpg"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Cropped Sweater",
+    "category": "Women’s Wear",
+    "subcategory": "Sweater",
+    "price": 1399,
+    "size": "L",
+    "used_months": 4,
+    "stock": 7,
+    "description": "Trendy cropped sweater crafted from soft knit fabric, ideal for layering over dresses or high-waisted jeans.",
+    "details": {
+      "material": "Linen",
+      "fit": "Tailored",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/021_1.png",
+      "assets/images/021_2.png",
+      "assets/images/021_3.png"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Sweater Vest",
+    "category": "Women’s Wear",
+    "subcategory": "Sweater",
+    "price": 1449,
+    "size": "L",
+    "used_months": 7,
+    "stock": 1,
+    "description": "A cozy sleeveless sweater vest for preppy layering, balancing warmth and lightweight comfort.",
+    "details": {
+      "material": "Cotton",
+      "fit": "Relaxed",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/022_1.png",
+      "assets/images/022_2.png",
+      "assets/images/022_3.png"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Turtleneck Sweater",
+    "category": "Women’s Wear",
+    "subcategory": "Sweater",
+    "price": 999,
+    "size": "XL",
+    "used_months": 12,
+    "stock": 2,
+    "description": "Classic turtleneck sweater offering warmth and grace, ideal for fall and winter wear.",
+    "details": {
+      "material": "Leather",
+      "fit": "Slim",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/023_1.png",
+      "assets/images/023_2.png",
+      "assets/images/023_3.png"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "V-Neck Sweater",
+    "category": "Women’s Wear",
+    "subcategory": "Sweater",
+    "price": 1049,
+    "size": "XL",
+    "used_months": 1,
+    "stock": 10,
+    "description": "Soft V-neck sweater that enhances layering versatility, perfect for formal or casual looks.",
+    "details": {
+      "material": "Wool",
+      "fit": "Oversized",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/024_1.png",
+      "assets/images/024_2.png",
+      "assets/images/024_3.png"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Baby Tee",
+    "category": "Women’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 1149,
+    "size": "L",
+    "used_months": 8,
+    "stock": 3,
+    "description": "Playful and fitted baby tee that channels youthful energy, great for casual and laid-back outfits.",
+    "details": {
+      "material": "Poly Blend",
+      "fit": "Slim",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/025_1.jpg",
+      "assets/images/025_2.jpg",
+      "assets/images/025_3.jpg"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Crop Blouse",
+    "category": "Women’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 849,
+    "size": "XS",
+    "used_months": 5,
+    "stock": 9,
+    "description": "Elegant cropped blouse that combines airy fabric and stylish cuts for modern streetwear flair.",
+    "details": {
+      "material": "Denim",
+      "fit": "Slim",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/026_1.jpg",
+      "assets/images/026_2.jpg",
+      "assets/images/026_3.jpg"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Satin Camisole",
+    "category": "Women’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 1049,
+    "size": "XS",
+    "used_months": 4,
+    "stock": 9,
+    "description": "Silky satin camisole with delicate straps, perfect for layering or standalone chic.",
+    "details": {
+      "material": "Leather",
+      "fit": "Tailored",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/027_1.png",
+      "assets/images/027_2.png",
+      "assets/images/027_3.png"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Sequin Top",
+    "category": "Women’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 849,
+    "size": "L",
+    "used_months": 5,
+    "stock": 7,
+    "description": "Eye-catching sequin top that sparkles at parties and adds glamour to evening outfits.",
+    "details": {
+      "material": "Leather",
+      "fit": "Regular",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/028_1.png",
+      "assets/images/028_2.png",
+      "assets/images/028_3.png"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Cap",
+    "category": "Men’s Wear",
+    "subcategory": "Accessories",
+    "price": 749,
+    "size": "M",
+    "used_months": 6,
+    "stock": 8,
+    "description": "A durable and comfortable cap made from breathable cotton, designed for daily wear and sporty fashion.",
+    "details": {
+      "material": "Denim",
+      "fit": "Slim",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/029_1.webp",
+      "assets/images/029_2.webp",
+      "assets/images/029_3.webp"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Chain",
+    "category": "Men’s Wear",
+    "subcategory": "Accessories",
+    "price": 449,
+    "size": "L",
+    "used_months": 9,
+    "stock": 9,
+    "description": "Minimalist metallic chain symbolizing bold simplicity, perfect for layering or standalone wear.",
+    "details": {
+      "material": "Wool",
+      "fit": "Regular",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/030_1.jpg",
+      "assets/images/030_2.webp",
+      "assets/images/030_3.webp"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Sunglasses",
+    "category": "Men’s Wear",
+    "subcategory": "Accessories",
+    "price": 899,
+    "size": "L",
+    "used_months": 7,
+    "stock": 4,
+    "description": "Modern men’s sunglasses offering protection and style for every occasion.",
+    "details": {
+      "material": "Wool",
+      "fit": "Regular",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/031_1.png",
+      "assets/images/031_2.png",
+      "assets/images/031_3.png"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Watch",
+    "category": "Men’s Wear",
+    "subcategory": "Accessories",
+    "price": 699,
+    "size": "L",
+    "used_months": 5,
+    "stock": 2,
+    "description": "A sleek and versatile wristwatch built to last, blending sophistication with durability.",
+    "details": {
+      "material": "Wool",
+      "fit": "Regular",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/032_1.webp",
+      "assets/images/032_2.webp",
+      "assets/images/032_3.webp"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Canvas Backpack",
+    "category": "Men’s Wear",
+    "subcategory": "Bags",
+    "price": 1249,
+    "size": "XL",
+    "used_months": 6,
+    "stock": 5,
+    "description": "Rugged canvas backpack with multi-pocket design, ideal for travel or casual use.",
+    "details": {
+      "material": "Denim",
+      "fit": "Oversized",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/033_1.webp",
+      "assets/images/033_2.webp",
+      "assets/images/033_3.webp"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Crossbody Bag",
+    "category": "Men’s Wear",
+    "subcategory": "Bags",
+    "price": 999,
+    "size": "XXL",
+    "used_months": 9,
+    "stock": 8,
+    "description": "Functional crossbody bag with adjustable straps and compact design for urban living.",
+    "details": {
+      "material": "Wool",
+      "fit": "Regular",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/034_1.avif",
+      "assets/images/034_2.avif",
+      "assets/images/034_3.avif"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Laptop Bag",
+    "category": "Men’s Wear",
+    "subcategory": "Bags",
+    "price": 799,
+    "size": "XL",
+    "used_months": 5,
+    "stock": 4,
+    "description": "Professional laptop bag with ample space and protective padding for devices and documents.",
+    "details": {
+      "material": "Wool",
+      "fit": "Tailored",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/034_1.avif",
+      "assets/images/034_2.avif",
+      "assets/images/034_3.avif"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Tote Bag",
+    "category": "Men’s Wear",
+    "subcategory": "Bags",
+    "price": 1699,
+    "size": "XL",
+    "used_months": 14,
+    "stock": 7,
+    "description": "A simple yet modern tote bag designed for men seeking minimalism and practicality.",
+    "details": {
+      "material": "Wool",
+      "fit": "Tailored",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/036_1.jpg",
+      "assets/images/036_2.jpg",
+      "assets/images/036_3.png"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Ash Grey Cargo Pants",
+    "category": "Men’s Wear",
+    "subcategory": "Bottoms",
+    "price": 1499,
+    "size": "L",
+    "used_months": 13,
+    "stock": 2,
+    "description": "Utility-inspired cargo pants in soft cotton for adventure or casual outings.",
+    "details": {
+      "material": "Wool",
+      "fit": "Oversized",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/037_1.PNG",
+      "assets/images/037_2.PNG",
+      "assets/images/037_3.PNG"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Charcoal Relaxed Trousers",
+    "category": "Men’s Wear",
+    "subcategory": "Bottoms",
+    "price": 1249,
+    "size": "XXL",
+    "used_months": 5,
+    "stock": 6,
+    "description": "Relaxed-fit charcoal trousers with breathable fabric for everyday sophistication.",
+    "details": {
+      "material": "Cotton",
+      "fit": "Relaxed",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/038_1.PNG",
+      "assets/images/038_2.PNG",
+      "assets/images/038_3.PNG"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Olive Cotton Chinos",
+    "category": "Men’s Wear",
+    "subcategory": "Bottoms",
+    "price": 999,
+    "size": "M",
+    "used_months": 9,
+    "stock": 3,
+    "description": "Olive chinos crafted from stretch cotton, balancing comfort and refined style.",
+    "details": {
+      "material": "Linen",
+      "fit": "Tailored",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/039_1.PNG",
+      "assets/images/039_2.PNG",
+      "assets/images/039_3.PNG"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Vintage Faded Jeans",
+    "category": "Men’s Wear",
+    "subcategory": "Bottoms",
+    "price": 1499,
+    "size": "L",
+    "used_months": 13,
+    "stock": 9,
+    "description": "Faded denim jeans offering rugged durability with a classic worn-in finish.",
+    "details": {
+      "material": "Synthetic",
+      "fit": "Relaxed",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/040_1.PNG",
+      "assets/images/040_2.PNG",
+      "assets/images/040_3.PNG"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Charcoal High Top Trainers",
+    "category": "Men’s Wear",
+    "subcategory": "Footwear",
+    "price": 1599,
+    "size": "S",
+    "used_months": 13,
+    "stock": 4,
+    "description": "High-top trainers in deep charcoal, offering urban comfort and support.",
+    "details": {
+      "material": "Denim",
+      "fit": "Tailored",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/041_1.PNG",
+      "assets/images/041_2.PNG",
+      "assets/images/041_3.PNG"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Retro White Sneakers",
+    "category": "Men’s Wear",
+    "subcategory": "Footwear",
+    "price": 1149,
+    "size": "XL",
+    "used_months": 3,
+    "stock": 6,
+    "description": "Classic white sneakers that match every outfit with effortless charm.",
+    "details": {
+      "material": "Cotton",
+      "fit": "Slim",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/042_1.PNG",
+      "assets/images/042_2.PNG",
+      "assets/images/042_3.PNG"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Tan Leather Loafers",
+    "category": "Men’s Wear",
+    "subcategory": "Footwear",
+    "price": 1049,
+    "size": "L",
+    "used_months": 1,
+    "stock": 10,
+    "description": "Polished tan leather loafers for a timeless, elegant appeal.",
+    "details": {
+      "material": "Leather",
+      "fit": "Regular",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/043_1.PNG",
+      "assets/images/043_2.PNG",
+      "assets/images/043_3.PNG"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Vintage Brown Boots",
+    "category": "Men’s Wear",
+    "subcategory": "Footwear",
+    "price": 1199,
+    "size": "XXL",
+    "used_months": 5,
+    "stock": 5,
+    "description": "Sturdy brown boots with vintage tone, built for comfort and endurance.",
+    "details": {
+      "material": "Poly Blend",
+      "fit": "Regular",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/044_1.PNG",
+      "assets/images/044_2.PNG",
+      "assets/images/044_3.PNG"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Classic Denim Trucker",
+    "category": "Men’s Wear",
+    "subcategory": "Jackets",
+    "price": 1649,
+    "size": "L",
+    "used_months": 11,
+    "stock": 4,
+    "description": "Iconic denim trucker jacket representing durability and rugged coolness.",
+    "details": {
+      "material": "Leather",
+      "fit": "Tailored",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/045_1.PNG",
+      "assets/images/045_2.PNG",
+      "assets/images/045_3.PNG"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Faux Suede Regular Fit",
+    "category": "Men’s Wear",
+    "subcategory": "Jackets",
+    "price": 2349,
+    "size": "XXL",
+    "used_months": 6,
+    "stock": 6,
+    "description": "Soft faux suede jacket adding texture and elegance to any outfit.",
+    "details": {
+      "material": "Synthetic",
+      "fit": "Oversized",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/046_1.PNG",
+      "assets/images/046_2.PNG",
+      "assets/images/046_3.PNG"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Khaki Field Jacket",
+    "category": "Men’s Wear",
+    "subcategory": "Jackets",
+    "price": 1949,
+    "size": "XL",
+    "used_months": 8,
+    "stock": 7,
+    "description": "Military-inspired khaki jacket with pockets and adjustable design.",
+    "details": {
+      "material": "Canvas",
+      "fit": "Relaxed",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/047_1.PNG",
+      "assets/images/047_2.PNG",
+      "assets/images/047_3.PNG"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Midnight Windbreaker",
+    "category": "Men’s Wear",
+    "subcategory": "Jackets",
+    "price": 2399,
+    "size": "XXL",
+    "used_months": 3,
+    "stock": 6,
+    "description": "Sporty windbreaker with lightweight weather resistance for all seasons.",
+    "details": {
+      "material": "Cotton",
+      "fit": "Slim",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/048_1.PNG",
+      "assets/images/048_2.PNG",
+      "assets/images/048_3.PNG"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Cable Cream Sweater",
+    "category": "Men’s Wear",
+    "subcategory": "Sweater",
+    "price": 1149,
+    "size": "XXL",
+    "used_months": 11,
+    "stock": 5,
+    "description": "Cable-knit cream sweater offering warmth and timeless sophistication.",
+    "details": {
+      "material": "Poly Blend",
+      "fit": "Relaxed",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/049_1.PNG",
+      "assets/images/049_2.PNG",
+      "assets/images/049_3.PNG"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Charcoal Zip Neck Wool",
+    "category": "Men’s Wear",
+    "subcategory": "Sweater",
+    "price": 849,
+    "size": "XXL",
+    "used_months": 5,
+    "stock": 1,
+    "description": "Wool zip-neck sweater that’s both cozy and stylish for cooler months.",
+    "details": {
+      "material": "Wool",
+      "fit": "Slim",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/050_1.PNG",
+      "assets/images/050_2.PNG",
+      "assets/images/050_3.PNG"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Heather Knit Pullover",
+    "category": "Men’s Wear",
+    "subcategory": "Sweater",
+    "price": 1049,
+    "size": "L",
+    "used_months": 8,
+    "stock": 1,
+    "description": "Soft heathered pullover providing warmth and refined comfort.",
+    "details": {
+      "material": "Denim",
+      "fit": "Regular",
+      "condition": "Excellent"
+    },
+    "images": [
+      "assets/images/051_1.PNG",
+      "assets/images/051_2.PNG",
+      "assets/images/051_3.PNG"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Maroon Knit Cardigan",
+    "category": "Men’s Wear",
+    "subcategory": "Sweater",
+    "price": 949,
+    "size": "XXL",
+    "used_months": 10,
+    "stock": 7,
+    "description": "Classic maroon cardigan ideal for layering over shirts or tees.",
+    "details": {
+      "material": "Wool",
+      "fit": "Oversized",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/052_1.PNG",
+      "assets/images/052_2.PNG",
+      "assets/images/052_3.PNG"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Green Crew Tee",
+    "category": "Men’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 1349,
+    "size": "S",
+    "used_months": 2,
+    "stock": 7,
+    "description": "Simple green crew-neck tee offering all-day comfort and a casual fit.",
+    "details": {
+      "material": "Denim",
+      "fit": "Regular",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/053_1.PNG",
+      "assets/images/053_2.PNG",
+      "assets/images/053_3.PNG"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Midnight Striped Polo",
+    "category": "Men’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 1099,
+    "size": "M",
+    "used_months": 11,
+    "stock": 9,
+    "description": "Striped polo shirt that combines sporty detailing with smart design.",
+    "details": {
+      "material": "Leather",
+      "fit": "Tailored",
+      "condition": "Good"
+    },
+    "images": [
+      "assets/images/054_1.PNG",
+      "assets/images/054_2.PNG",
+      "assets/images/054_3.PNG"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Sandstone Linen Shirt",
+    "category": "Men’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 1199,
+    "size": "XL",
+    "used_months": 9,
+    "stock": 5,
+    "description": "Breathable linen shirt in sandstone hue, perfect for summer styling.",
+    "details": {
+      "material": "Synthetic",
+      "fit": "Slim",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/055_1.PNG",
+      "assets/images/055_2.PNG",
+      "assets/images/055_3.PNG"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Vintage Graphic Tee",
+    "category": "Men’s Wear",
+    "subcategory": "T-Shirts",
+    "price": 1199,
+    "size": "L",
+    "used_months": 7,
+    "stock": 8,
+    "description": "Retro-inspired graphic tee that brings character and cool to any outfit.",
+    "details": {
+      "material": "Cotton",
+      "fit": "Relaxed",
+      "condition": "Very good"
+    },
+    "images": [
+      "assets/images/056_1.PNG",
+      "assets/images/056_2.PNG",
+      "assets/images/056_3.PNG"
+    ]
+  }
+]

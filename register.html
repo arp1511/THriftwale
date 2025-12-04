@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThrifTWale — Register</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <style>
+    .register-container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 32px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    
+    .form-section {
+      margin-bottom: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    
+    .form-section:last-child {
+      border-bottom: none;
+    }
+    
+    .form-section h3 {
+      margin: 0 0 16px 0;
+      font-size: 18px;
+      color: #111827;
+      font-weight: 600;
+    }
+    
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    
+    .form-row.single {
+      grid-template-columns: 1fr;
+    }
+    
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    
+    .form-group label {
+      font-size: 14px;
+      font-weight: 500;
+      color: #374151;
+    }
+    
+    .form-group label .optional {
+      color: #9ca3af;
+      font-weight: 400;
+      font-size: 13px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 10px 12px;
+      border: 1.5px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    }
+    
+    .gender-options {
+      display: flex;
+      gap: 24px;
+      margin-top: 8px;
+    }
+    
+    .gender-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      padding: 10px 16px;
+      border: 2px solid #e5e7eb;
+      border-radius: 8px;
+      transition: all 0.2s;
+      flex: 1;
+      justify-content: center;
+    }
+    
+    .gender-option:hover {
+      border-color: #3b82f6;
+      background: #eff6ff;
+    }
+    
+    .gender-option input[type="radio"] {
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+    
+    .gender-option input[type="radio"]:checked + label {
+      color: #3b82f6;
+      font-weight: 600;
+    }
+    
+    .gender-option.selected {
+      border-color: #3b82f6;
+      background: #eff6ff;
+    }
+    
+    .gender-option label {
+      cursor: pointer;
+      margin: 0;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    
+    .password-strength {
+      height: 4px;
+      background: #e5e7eb;
+      border-radius: 2px;
+      margin-top: 6px;
+      overflow: hidden;
+    }
+    
+    .password-strength-bar {
+      height: 100%;
+      width: 0%;
+      transition: all 0.3s;
+      border-radius: 2px;
+    }
+    
+    .password-strength-bar.weak { width: 33%; background: #ef4444; }
+    .password-strength-bar.medium { width: 66%; background: #f59e0b; }
+    .password-strength-bar.strong { width: 100%; background: #10b981; }
+    
+    .password-match {
+      font-size: 13px;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+    
+    .password-match.error { color: #ef4444; }
+    .password-match.success { color: #10b981; }
+    
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-top: 24px;
+    }
+    
+    .submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+    }
+    
+    .submit-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+    
+    .login-link {
+      text-align: center;
+      margin-top: 20px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+    
+    .login-link a {
+      color: #3b82f6;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    
+    .login-link a:hover {
+      text-decoration: underline;
+    }
+    
+    @media (max-width: 640px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      
+      .gender-options {
+        flex-direction: column;
+      }
+      
+      .register-container {
+        padding: 24px 16px;
+        margin: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="navbar"></header>
+  
+  <main>
+    <div class="register-container">
+      <h1 style="text-align: center; margin-bottom: 8px;">Create Account</h1>
+      <p style="text-align: center; color: #6b7280; margin-bottom: 32px;">Join थ्रिफ्टवाले community</p>
+      
+      <form id="register-form">
+        <!-- Personal Information -->
+        <div class="form-section">
+          <h3>Personal Information</h3>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name *</label>
+              <input type="text" id="firstName" required placeholder="John" />
+            </div>
+            
+            <div class="form-group">
+              <label>Last Name *</label>
+              <input type="text" id="lastName" required placeholder="Doe" />
+            </div>
+          </div>
+          
+          <div class="form-row single">
+            <div class="form-group">
+              <label>Middle Name <span class="optional">(Optional)</span></label>
+              <input type="text" id="middleName" placeholder="Optional" />
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date of Birth *</label>
+              <input type="date" id="dob" required />
+              <small class="muted">Note: Birthdate cannot be changed later.</small>
+            </div>
+            
+            <div class="form-group">
+              <label>Gender *</label>
+              <div class="gender-options">
+                <div class="gender-option">
+                  <input type="radio" id="male" name="gender" value="male" required />
+                  <label for="male">Male</label>
+                </div>
+                <div class="gender-option">
+                  <input type="radio" id="female" name="gender" value="female" required />
+                  <label for="female">Female</label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Information -->
+        <div class="form-section">
+          <h3>Contact Information</h3>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address *</label>
+              <input type="email" id="email" required placeholder="john@example.com" />
+            </div>
+            
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" id="phone" required placeholder="+91 98765 43210" />
+            </div>
+          </div>
+        </div>
+        
+        <!-- Address -->
+        <div class="form-section">
+          <h3>Address</h3>
+          
+          <div class="form-row single">
+            <div class="form-group">
+              <label>Street Address *</label>
+              <input type="text" id="address" required placeholder="123 Main Street" />
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label>City *</label>
+              <input type="text" id="city" required placeholder="Mumbai" />
+            </div>
+            
+            <div class="form-group">
+              <label>State/Province *</label>
+              <input type="text" id="state" required placeholder="Maharashtra" />
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label>Postal Code *</label>
+              <input type="text" id="postal" required placeholder="400001" />
+            </div>
+            
+            <div class="form-group">
+              <label>Country *</label>
+              <select id="country" required>
+                <option value="">Select Country</option>
+                <option value="IN">India</option>
+                <option value="US">United States</option>
+                <option value="GB">United Kingdom</option>
+                <option value="CA">Canada</option>
+                <option value="AU">Australia</option>
+                <option value="AF">Afghanistan</option>
+                <option value="AL">Albania</option>
+                <option value="DZ">Algeria</option>
+                <option value="AR">Argentina</option>
+                <option value="AM">Armenia</option>
+                <option value="AT">Austria</option>
+                <option value="BD">Bangladesh</option>
+                <option value="BE">Belgium</option>
+                <option value="BR">Brazil</option>
+                <option value="BG">Bulgaria</option>
+                <option value="KH">Cambodia</option>
+                <option value="CN">China</option>
+                <option value="CO">Colombia</option>
+                <option value="CR">Costa Rica</option>
+                <option value="HR">Croatia</option>
+                <option value="CZ">Czech Republic</option>
+                <option value="DK">Denmark</option>
+                <option value="EG">Egypt</option>
+                <option value="FI">Finland</option>
+                <option value="FR">France</option>
+                <option value="DE">Germany</option>
+                <option value="GR">Greece</option>
+                <option value="HK">Hong Kong</option>
+                <option value="HU">Hungary</option>
+                <option value="IS">Iceland</option>
+                <option value="ID">Indonesia</option>
+                <option value="IR">Iran</option>
+                <option value="IQ">Iraq</option>
+                <option value="IE">Ireland</option>
+                <option value="IL">Israel</option>
+                <option value="IT">Italy</option>
+                <option value="JP">Japan</option>
+                <option value="JO">Jordan</option>
+                <option value="KZ">Kazakhstan</option>
+                <option value="KE">Kenya</option>
+                <option value="KR">South Korea</option>
+                <option value="KW">Kuwait</option>
+                <option value="LV">Latvia</option>
+                <option value="LB">Lebanon</option>
+                <option value="LY">Libya</option>
+                <option value="LT">Lithuania</option>
+                <option value="MY">Malaysia</option>
+                <option value="MX">Mexico</option>
+                <option value="MA">Morocco</option>
+                <option value="NP">Nepal</option>
+                <option value="NL">Netherlands</option>
+                <option value="NZ">New Zealand</option>
+                <option value="NG">Nigeria</option>
+                <option value="NO">Norway</option>
+                <option value="OM">Oman</option>
+                <option value="PK">Pakistan</option>
+                <option value="PE">Peru</option>
+                <option value="PH">Philippines</option>
+                <option value="PL">Poland</option>
+                <option value="PT">Portugal</option>
+                <option value="QA">Qatar</option>
+                <option value="RO">Romania</option>
+                <option value="RU">Russia</option>
+                <option value="SA">Saudi Arabia</option>
+                <option value="SG">Singapore</option>
+                <option value="SK">Slovakia</option>
+                <option value="SI">Slovenia</option>
+                <option value="ZA">South Africa</option>
+                <option value="ES">Spain</option>
+                <option value="LK">Sri Lanka</option>
+                <option value="SE">Sweden</option>
+                <option value="CH">Switzerland</option>
+                <option value="TW">Taiwan</option>
+                <option value="TH">Thailand</option>
+                <option value="TR">Turkey</option>
+                <option value="UA">Ukraine</option>
+                <option value="AE">United Arab Emirates</option>
+                <option value="VN">Vietnam</option>
+                <option value="YE">Yemen</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Password -->
+        <div class="form-section">
+          <h3>Security</h3>
+          
+          <div class="form-row single">
+            <div class="form-group">
+              <label>Password *</label>
+              <input type="password" id="password" required placeholder="Enter strong password" />
+              <div class="password-strength">
+                <div class="password-strength-bar" id="strengthBar"></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="form-row single">
+            <div class="form-group">
+              <label>Confirm Password *</label>
+              <input type="password" id="confirmPassword" required placeholder="Re-enter password" />
+              <div class="password-match" id="passwordMatch"></div>
+            </div>
+          </div>
+        </div>
+        
+        <button type="submit" class="submit-btn" id="submitBtn">Create Account</button>
+        
+        <div class="login-link">
+          Already have an account? <a href="login.html">Login here</a>
+        </div>
+      </form>
+    </div>
+  </main>
+  
+  <footer class="footer">© 2025 ThrifT<span class="brand__wale">Wale</span></footer>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  
+  <script src="js/auth.js"></script>
+  <script src="js/firebase-products.js"></script>
+  <script src="js/firebase-cart.js"></script>
+  <script src="js/app.js"></script>
+  
+  <script>
+    // Set max date to 18 years ago
+    const today = new Date();
+    const maxDate = new Date(today.getFullYear() - 18, today.getMonth(), today.getDate());
+    document.getElementById('dob').max = maxDate.toISOString().split('T')[0];
+    
+    // Gender selection styling
+    document.querySelectorAll('.gender-option').forEach(option => {
+      option.addEventListener('click', function() {
+        document.querySelectorAll('.gender-option').forEach(o => o.classList.remove('selected'));
+        this.classList.add('selected');
+        this.querySelector('input[type="radio"]').checked = true;
+      });
+    });
+    
+    // Password strength checker
+    const passwordInput = document.getElementById('password');
+    const strengthBar = document.getElementById('strengthBar');
+    
+    passwordInput.addEventListener('input', function() {
+      const password = this.value;
+      let strength = 0;
+      
+      if (password.length >= 8) strength++;
+      if (password.match(/[a-z]/) && password.match(/[A-Z]/)) strength++;
+      if (password.match(/[0-9]/)) strength++;
+      if (password.match(/[^a-zA-Z0-9]/)) strength++;
+      
+      strengthBar.className = 'password-strength-bar';
+      if (strength === 0) strengthBar.className += '';
+      else if (strength <= 2) strengthBar.className += ' weak';
+      else if (strength === 3) strengthBar.className += ' medium';
+      else strengthBar.className += ' strong';
+    });
+    
+    // Password match checker
+    const confirmPassword = document.getElementById('confirmPassword');
+    const passwordMatch = document.getElementById('passwordMatch');
+    
+    confirmPassword.addEventListener('input', function() {
+      if (this.value === '') {
+        passwordMatch.textContent = '';
+        return;
+      }
+      
+      if (this.value === passwordInput.value) {
+        passwordMatch.textContent = '✓ Passwords match';
+        passwordMatch.className = 'password-match success';
+      } else {
+        passwordMatch.textContent = '✗ Passwords do not match';
+        passwordMatch.className = 'password-match error';
+      }
+    });
+    
+    // Form submission
+    const form = document.getElementById('register-form');
+    const submitBtn = document.getElementById('submitBtn');
+    
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      // Validate passwords match
+      if (passwordInput.value !== confirmPassword.value) {
+        alert('Passwords do not match!');
+        return;
+      }
+      
+      // Validate password strength
+      if (passwordInput.value.length < 6) {
+        alert('Password must be at least 6 characters long');
+        return;
+      }
+      
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Creating Account...';
+      
+      try {
+        const email = document.getElementById('email').value;
+        const password = passwordInput.value;
+        
+        // Create user in Firebase Auth
+        const userCredential = await firebaseAuth.createUserWithEmailAndPassword(email, password);
+        const user = userCredential.user;
+        
+        // Prepare user data
+        const userData = {
+          firstName: document.getElementById('firstName').value,
+          lastName: document.getElementById('lastName').value,
+          middleName: document.getElementById('middleName').value || '',
+          dob: document.getElementById('dob').value,
+          gender: document.querySelector('input[name="gender"]:checked').value,
+          email: email,
+          phone: document.getElementById('phone').value,
+          address: {
+            street: document.getElementById('address').value,
+            city: document.getElementById('city').value,
+            state: document.getElementById('state').value,
+            postal: document.getElementById('postal').value,
+            country: document.getElementById('country').value
+          },
+          createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+          uid: user.uid
+        };
+        
+        // Save to Firestore
+        await firebaseDB.collection('users').doc(user.uid).set(userData);
+        
+        // Update display name
+        await user.updateProfile({
+          displayName: `${userData.firstName} ${userData.lastName}`
+        });
+        
+        try {
+          const isAdm = await (window.FirebaseUser && FirebaseUser.isAdmin ? FirebaseUser.isAdmin() : Promise.resolve(false));
+          window.location.href = isAdm ? 'admin.html' : 'index.html';
+        } catch(_){ window.location.href = 'index.html'; }
+        
+      } catch (error) {
+        console.error('Registration error:', error);
+        alert(error.message);
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Create Account';
+      }
+    });
+  </script>
+</body>
+</html>
